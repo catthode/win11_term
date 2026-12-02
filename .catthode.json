@@ -1,5 +1,12 @@
 {
   "name": "Windows Terminal",
-  "icon": "fa-brands fa-windows",
-  "description": "JSON scheme for the modern Windows terminal."
+  "description": "Color scheme for PowerShell, Command Prompt, WSL, and other profiles.",
+  "keywords": "windows terminal powershell command prompt",
+  "icon": {
+    "glyph": "⊞"
+  },
+  "install": {
+    "text": "Add catthode.json to settings.json",
+    "copy": "Add catthode.json to the Windows Terminal schemes array"
+  }
 }
